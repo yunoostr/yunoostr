@@ -16,8 +16,7 @@
 </tr>
 </table>
 
-<img src="https://github-readme-stats.vercel.app/api?username=yunoostr&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&ring_color=ffffff" width="49%" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=yunoostr&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=c9c9c9&dates=777777&stroke=3b3b3b" width="49%" alt="commit streak" />
+<img src="https://streak-stats.demolab.com?user=yunoostr&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=c9c9c9&dates=777777&stroke=3b3b3b" alt="commit streak" />
 
 <img src="https://raw.githubusercontent.com/yunoostr/yunoostr/output/snake.svg" width="100%" alt="snake eating my contribution graph" />
 <p align="right"><sub>snake by <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
